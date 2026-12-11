@@ -1,0 +1,6 @@
+{
+  "name": "Bangla Motion",
+  "description": "Bangla Motion Studio 2.0 — বাংলা ও ইংরেজি মোশন ভিডিও, সাবটাইটেল, ভয়েসওভার ও অ্যানিমেশন স্টুডিও",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
